@@ -2,8 +2,6 @@
 
 An agentic Retrieval-Augmented Generation (RAG) web app that indexes PDF text and images using a vector database (FAISS) via backend. Users can query the knowledge base using natural language — the application uses OpenAI's GPT model to process queries and return relevant information using an agentic retrieve-and-generate pipeline.
 
-![GitHub License](https://img.shields.io/github/license/bullig2404/Agentic-RAG?style=flat&label=License&labelColor=%23201f31)
-
 ## Get Started
 
 - Clone the repository: `git clone https://github.com/bullig2404/Agentic-RAG.git`
